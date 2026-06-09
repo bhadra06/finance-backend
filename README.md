@@ -131,7 +131,7 @@ JWT Authentication
 Pagination & Sorting
 Password encryption (BCrypt)
 Frontend integration (React)
-Advanced analytics (monthly trends)
+Advanced analytics  (monthly trends)
 🏁 Conclusion
 
 This project demonstrates backend development using Spring Boot with secure REST APIs, role-based access control, database persistence, and analytical data processing.
